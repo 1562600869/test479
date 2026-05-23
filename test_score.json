@@ -1,0 +1,56 @@
+{
+  "notes": [
+    {
+      "pitch": "C4",
+      "duration": "quarter",
+      "measure": 0,
+      "beat": 0,
+      "accidental": "none"
+    },
+    {
+      "pitch": "D4",
+      "duration": "quarter",
+      "measure": 0,
+      "beat": 1,
+      "accidental": "none"
+    },
+    {
+      "pitch": "E4",
+      "duration": "quarter",
+      "measure": 0,
+      "beat": 2,
+      "accidental": "none"
+    },
+    {
+      "pitch": "F4",
+      "duration": "quarter",
+      "measure": 0,
+      "beat": 3,
+      "accidental": "none"
+    },
+    {
+      "pitch": "G4",
+      "duration": "half",
+      "measure": 1,
+      "beat": 0,
+      "accidental": "sharp"
+    },
+    {
+      "pitch": "A4",
+      "duration": "half",
+      "measure": 1,
+      "beat": 2,
+      "accidental": "none"
+    },
+    {
+      "pitch": "B4",
+      "duration": "whole",
+      "measure": 2,
+      "beat": 0,
+      "accidental": "none"
+    }
+  ],
+  "keySignature": "C",
+  "timeSignature": "4/4",
+  "bpm": 100
+}
